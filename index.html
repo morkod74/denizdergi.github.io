@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ana Sayfa | Dergi Adı</title>
+  <meta name="description" content="Dergi Adı - Ana Sayfa">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="marka" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0b5cab"/><path d="M4 13c3-4 6-4 9 0s6 4 9 0 4-3 6-1" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M4 20c3-4 6-4 9 0s6 4 9 0 4-3 6-1" fill="none" stroke="#9fd0f5" stroke-width="2.2" stroke-linecap="round"/></svg>Dergi Adı</a>
+    <button class="menu-dugme" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu-perde"></div>
+<nav class="menu-panel" id="menu" aria-label="Ana menü">
+  <ul>
+      <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
+      <li><a href="hakkimizda.html">Hakkımızda</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+      <li><a href="kalemimizden.html">Kalemimizden</a></li>
+      <li><a href="fotograf.html">Fotoğraf</a></li>
+      <li><a href="biyografi.html">Biyografi</a></li>
+      <li><a href="tarih.html">Tarih</a></li>
+  </ul>
+</nav>
+
+<main>
+<section class="kahraman">
+  <div class="kap">
+    <h1>Dergi Adı</h1>
+    <p>Derginizin kısa tanıtım cümlesini buraya yazın.</p>
+    <a class="dugme" href="#bu-ayin-sayisi">Bu Ayın Sayısı</a>
+    <a class="dugme hayalet" href="hakkimizda.html">Hakkımızda</a>
+  </div>
+</section>
+
+<!-- ============ AYLIK SAYI DUYURUSU ============ -->
+<section class="bolum" id="bu-ayin-sayisi">
+  <div class="kap">
+    <div class="ay-sayisi">
+
+      <!-- KAPAK GÖRSELİ: Aşağıdaki div'in içindeki <span> satırını silip yerine
+           <img src="gorseller/kapak.jpg" alt="Bu ayın sayısı kapağı"> yazın -->
+      <div class="foto-alani oran-3-4"><span>Sayı kapağı</span></div>
+
+      <div>
+        <span class="rozet">Ay Yıl · Sayı No</span>
+        <h2>Bu Ayın Sayısı Yayında</h2>
+        <!-- SAYI DUYURU METNİ -->
+        <div class="metin-alani">
+      <!-- SAYI DUYURU METNİ -->
+      <p>Bu ayki sayımızın duyuru metnini buraya yazın: ana dosya konusu, yazarlar, yeni köşeler...</p>
+    </div>
+        <p></p>
+        <!-- PDF bağlantısı: href="#" yerine sayının PDF dosyasının yolunu yazın -->
+        <a class="dugme mavi" href="#">Sayıyı Oku</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÖNE ÇIKANLAR ============ -->
+<section class="bolum">
+  <div class="kap">
+    <div class="bolum-baslik">
+      <h2>Bu Sayıdan</h2>
+      <p>Sayıdaki öne çıkan yazıları ve köşeleri burada tanıtın.</p>
+    </div>
+    <div class="uc-sutun">
+      <article class="kart">
+        <div class="foto-alani oran-4-3"><span>Fotoğraf alanı</span></div>
+        <h3>Yazı başlığı</h3>
+        <p class="soluk">Kısa özet metni.</p>
+      </article>
+      <article class="kart">
+        <div class="foto-alani oran-4-3"><span>Fotoğraf alanı</span></div>
+        <h3>Yazı başlığı</h3>
+        <p class="soluk">Kısa özet metni.</p>
+      </article>
+      <article class="kart">
+        <div class="foto-alani oran-4-3"><span>Fotoğraf alanı</span></div>
+        <h3>Yazı başlığı</h3>
+        <p class="soluk">Kısa özet metni.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GENEL TANITIM ============ -->
+<section class="bolum">
+  <div class="kap iki-sutun">
+    <div>
+      <h2>Derginiz hakkında</h2>
+      <div class="metin-alani">
+      <!-- TANITIM METNİ -->
+      <p>Buraya metninizi yazın. Bu alanı silip kendi paragraflarınızı ekleyebilirsiniz.</p>
+    </div>
+      <p></p>
+      <a class="dugme mavi" href="hakkimizda.html">Daha fazlası</a>
+    </div>
+    <div class="foto-alani oran-4-3"><span>Fotoğraf alanı</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="alt">
+  <div class="kap">
+    <nav aria-label="Alt menü"><a href="hakkimizda.html">Hakkımızda</a> <a href="iletisim.html">İletişim</a> <a href="kalemimizden.html">Kalemimizden</a> <a href="fotograf.html">Fotoğraf</a> <a href="biyografi.html">Biyografi</a> <a href="tarih.html">Tarih</a></nav>
+    <p>© 2026 Dergi Adı. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
